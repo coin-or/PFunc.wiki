@@ -1,4 +1,3 @@
-
 # Welcome to PFunc
 
 `PFunc`, short for Parallel Functions, is a lightweight and portable library that provides C and C++ APIs to express task parallelism. The features offered by `PFunc` are a strict superset of the features offered by current solutions for task parallelism.  Some of the highlights of `PFunc` are: 
@@ -26,22 +25,16 @@
 ## Download and installation
 The latest release of `PFunc` is *1.0.2*. This can be downloaded from [here](http://www.coin-or.org/download/source/PFunc). The installation instructions can be found in the INSTALL and README files in the `PFunc` distribution. `PFunc` is currently tested on Ubuntu Linux with GCC, Fedora Linux with GCC, RHEL server with GCC running on PPC, OS X Leopard with GCC, and AIX with XLC compilers.
 
-== Project Links == 
- *  Help with COIN-OR: [CoinHelp page](https://projects.coin-or.org/BuildTools/wiki/).
+## Project Links
  * [PFunc Tutorial](http://osl.iu.edu/~pkambadu/tutorial.pdf).
- * Thesis and slides: [http://osl.iu.edu/~pkambadu]
+ * Thesis and slides: http://osl.iu.edu/~pkambadu
  * `PFunc` mailing lists:
    * For general questions: [PFunc mailing list](http://list.coin-or.org/mailman/listinfo/pfunc).
    * For tickets: [PFunc-tickets mailing list](http://list.coin-or.org/mailman/listinfo/pfunc-tickets).
-  * Reporting bugs:
-   * For download and installation: Go to the [WikiStart BuildTools Trac page] and post a new ticket. Follow these [instructions](http://www.coin-or.org/faqs.html#q10).
-   * For a `PFunc` Bug: Post a new ticket. Follow these [instructions](http://www.coin-or.org/faqs.html#q10).
  * [COIN-OR home page](http://www.coin-or.org/)
-
 
 ## Author
 Prabhanjan Kambadur
-
 
 ## Contributors
 Anshul Gupta
